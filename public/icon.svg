@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="114" fill="#18181b"/>
+  <!-- QR corner squares -->
+  <rect x="80" y="80" width="140" height="140" rx="16" fill="none" stroke="white" stroke-width="28"/>
+  <rect x="108" y="108" width="84" height="84" rx="6" fill="white"/>
+  <rect x="292" y="80" width="140" height="140" rx="16" fill="none" stroke="white" stroke-width="28"/>
+  <rect x="320" y="108" width="84" height="84" rx="6" fill="white"/>
+  <rect x="80" y="292" width="140" height="140" rx="16" fill="none" stroke="white" stroke-width="28"/>
+  <rect x="108" y="320" width="84" height="84" rx="6" fill="white"/>
+  <!-- QR data dots -->
+  <rect x="292" y="292" width="32" height="32" rx="4" fill="white"/>
+  <rect x="340" y="292" width="32" height="32" rx="4" fill="white"/>
+  <rect x="388" y="292" width="32" height="32" rx="4" fill="white"/>
+  <rect x="292" y="340" width="32" height="32" rx="4" fill="white"/>
+  <rect x="388" y="340" width="32" height="32" rx="4" fill="white"/>
+  <rect x="292" y="388" width="32" height="32" rx="4" fill="white"/>
+  <rect x="340" y="388" width="32" height="32" rx="4" fill="white"/>
+  <rect x="388" y="388" width="32" height="32" rx="4" fill="white"/>
+</svg>
